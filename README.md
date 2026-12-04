@@ -40,7 +40,7 @@ referências — e um selo que mostra **quanta evidência científica existe** p
 | 📑 **Índice automático** | Os títulos do artigo viram o menu lateral "Nesta página". |
 | ⚠️ **Avisos de segurança** | Contraindicações, efeitos adversos e interações medicamentosas em destaque. |
 | 🔗 **Conteúdo conectado** | Plantas ligam às condições em que são usadas, e vice-versa. |
-| 📱 **Responsivo** | Tema escuro botânico, pensado para leitura no celular. |
+| 🌗 **Tema claro e escuro** | Visual botânico em verde, com botão no canto da tela para alternar; pensado para leitura no celular. |
 | ✍️ **Fácil de editar** | Novos artigos são só arquivos Markdown — sem banco de dados, sem backend. |
 
 <div align="center">
@@ -108,7 +108,7 @@ src/
 
 - **Frontmatter:** usamos o pacote `yaml` em vez de `gray-matter`, porque o `gray-matter` depende de APIs do Node (`Buffer`, `fs`) e quebra no navegador.
 - **Busca:** local, sem acentos e sem diferenciar maiúsculas; pesquisa título, nomes de plantas, palavras-chave, categoria e texto.
-- **Visual:** estilo "botânico editorial" em tema escuro — fonte Hanken Grotesk (títulos e texto) via Google Fonts, hero com foto, catálogo em três colunas sem cartões, selos de evidência planos, paleta em `src/styles/variables.css`, ícones SVG próprios em `components/Icon`.
+- **Visual:** estilo "botânico editorial" com tema escuro (padrão) e claro, alternados por um botão, com fonte Hanken Grotesk (títulos e texto) via Google Fonts, hero com foto, catálogo em três colunas sem cartões, selos de evidência planos, paleta em `src/styles/variables.css`, ícones SVG próprios em `components/Icon`.
 
 </details>
 
