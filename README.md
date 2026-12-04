@@ -53,8 +53,8 @@ referências — e um selo que mostra **quanta evidência científica existe** p
 
 ## 🌱 Conteúdo atual
 
-- **Plantas medicinais:** Agrião · Alecrim · Alho · Cravo-da-índia
-- **Infusões:** Chá de alecrim · Chá de camomila
+- **Plantas medicinais:** Agrião · Alecrim · Alho · Cravo-da-índia · Erva-cidreira · Hortelã · Louro
+- **Infusões:** Chá de alecrim · Chá de camomila · Chá de erva-cidreira · Chá de louro
 - **Condições:** Resfriado comum · Insônia
 
 ## 🚀 Rodar localmente

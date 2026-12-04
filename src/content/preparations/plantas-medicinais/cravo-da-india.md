@@ -36,7 +36,7 @@ Feito com os botões florais secos. Deve ser consumido **com moderação** e com
 
 ### Chá de cravo com louro
 
-Receita popular que combina cravo-da-índia e folhas secas de louro, fervidos em água.
+Receita popular que combina cravo-da-índia e folhas secas de [louro](/preparacoes/louro), fervidos em água.
 
 > **Conteúdo pendente:** quantidades, tempo de preparo e frequência dos chás de cravo serão publicados somente após conferência em fonte confiável. O cravo-da-índia não consta no *Formulário de Fitoterápicos da Farmacopeia Brasileira* (1ª edição).
 
