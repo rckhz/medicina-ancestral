@@ -457,6 +457,7 @@ img {
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
+  min-height: clamp(32rem, 66vh, 40rem);
   padding-top: clamp(3rem, 8vh, 5rem);
   padding-bottom: clamp(3rem, 8vh, 5rem);
 }
