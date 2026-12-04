@@ -57,11 +57,13 @@ h3 {
 
 h1 {
   font-size: clamp(2.5rem, 5.5vw, 3.8rem);
-  letter-spacing: -0.01em;
+  font-weight: 700;
+  letter-spacing: -0.03em;
 }
 
 h2 {
   font-size: clamp(1.75rem, 3vw, 2.25rem);
+  letter-spacing: -0.02em;
   margin-top: 1.75em;
 }
 
@@ -72,7 +74,7 @@ h3 {
 
 h1 em,
 h2 em {
-  font-style: italic;
+  font-style: normal;
   color: var(--accent);
 }
 
@@ -202,9 +204,9 @@ img {
   text-decoration: none;
   color: var(--heading);
   font-family: var(--font-heading);
-  font-size: 1.45rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
   white-space: nowrap;
 }
 
@@ -218,8 +220,7 @@ img {
 }
 
 .logo__text em {
-  font-style: italic;
-  font-weight: 500;
+  font-style: normal;
   color: var(--accent);
 }
 
@@ -470,7 +471,7 @@ img {
 }
 
 .hero__title em {
-  font-style: italic;
+  font-style: normal;
   color: var(--gold-soft);
 }
 
@@ -708,7 +709,6 @@ img {
 .category-card__count {
   margin-top: 0.35rem;
   font-family: var(--font-heading);
-  font-style: italic;
   font-size: 0.95rem;
   color: var(--text-muted);
 }
@@ -777,7 +777,7 @@ img {
 .evidence-legend > div::before {
   content: counter(nivel, decimal-leading-zero);
   font-family: var(--font-heading);
-  font-style: italic;
+  font-variant-numeric: tabular-nums;
   font-size: 0.9rem;
   color: var(--text-muted);
 }

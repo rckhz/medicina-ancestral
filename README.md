@@ -108,7 +108,7 @@ src/
 
 - **Frontmatter:** usamos o pacote `yaml` em vez de `gray-matter`, porque o `gray-matter` depende de APIs do Node (`Buffer`, `fs`) e quebra no navegador.
 - **Busca:** local, sem acentos e sem diferenciar maiúsculas; pesquisa título, nomes de plantas, palavras-chave, categoria e texto.
-- **Visual:** estilo "botânico editorial" em tema escuro — fontes Literata (títulos) e Hanken Grotesk (texto) via Google Fonts, hero com foto, catálogo em três colunas sem cartões, selos de evidência planos, paleta em `src/styles/variables.css`, ícones SVG próprios em `components/Icon`.
+- **Visual:** estilo "botânico editorial" em tema escuro — fonte Hanken Grotesk (títulos e texto) via Google Fonts, hero com foto, catálogo em três colunas sem cartões, selos de evidência planos, paleta em `src/styles/variables.css`, ícones SVG próprios em `components/Icon`.
 
 </details>
 
