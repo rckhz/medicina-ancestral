@@ -36,8 +36,6 @@ A hortelã contém **óleos essenciais** e **compostos fenólicos**, como **áci
 
 Feito com as folhas secas ou frescas, por infusão: água fervente despejada sobre as folhas, com a xícara tampada.
 
-> **Conteúdo pendente:** quantidades e frequência do chá de hortelã comum serão publicadas somente após conferência em fonte confiável. O *Formulário de Fitoterápicos da Farmacopeia Brasileira* (1ª edição) traz fórmula apenas para a hortelã-pimenta, que é outra espécie.
-
 ## Evidências
 
 | Finalidade | Classificação |

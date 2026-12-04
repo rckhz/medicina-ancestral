@@ -48,6 +48,7 @@ export type IconName =
   | 'sparkle'
   | 'activity'
   | 'moon'
+  | 'sun'
   | 'heart'
   | 'smile'
   | 'search'

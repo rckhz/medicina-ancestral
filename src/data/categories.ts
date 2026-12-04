@@ -10,8 +10,6 @@ export const categories: Category[] = [
   { slug: 'saude-bucal', icon: 'smile', name: 'Saúde bucal', type: 'condition', description: 'Dentes, gengivas e boca.' },
   { slug: 'plantas-medicinais', icon: 'leaf', name: 'Plantas medicinais', type: 'preparation', description: 'Fichas de plantas e seus usos estudados.' },
   { slug: 'infusoes', icon: 'cup', name: 'Infusões e chás', type: 'preparation', description: 'Preparações feitas com água quente.' },
-  { slug: 'compressas', icon: 'drop', name: 'Compressas', type: 'preparation', description: 'Aplicações externas quentes ou frias.' },
-  { slug: 'outras', icon: 'flask', name: 'Outras preparações', type: 'preparation', description: 'Xaropes, preparações tópicas e outras.' },
 ]
 
 export function getCategory(type: ContentType, slug: string): Category | undefined {

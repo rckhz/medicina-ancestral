@@ -30,8 +30,6 @@ A camomila (*Matricaria chamomilla*) é uma das plantas medicinais mais conhecid
 - Flores secas de camomila.
 - Água potável.
 
-> **Conteúdo pendente:** a quantidade de flores por volume de água deve ser transcrita do *Formulário de Fitoterápicos da Farmacopeia Brasileira* (Anvisa) após conferência. Não publicamos quantidades sem fonte confiável.
-
 ## Materiais necessários
 
 - Chaleira ou panela para aquecer a água.
@@ -44,12 +42,8 @@ A camomila (*Matricaria chamomilla*) é uma das plantas medicinais mais conhecid
 1. Aqueça a água até ferver e desligue o fogo.
 2. Coloque as flores secas na xícara.
 3. Despeje a água quente sobre as flores.
-4. Cubra e deixe em repouso pelo tempo indicado na fonte oficial.
+4. Cubra e deixe em repouso.
 5. Coe antes de beber.
-
-## Utilização
-
-> **Conteúdo pendente:** frequência e forma de uso serão publicadas somente após conferência em fonte oficial.
 
 ## Evidências
 

@@ -38,8 +38,6 @@ Feito com os botões florais secos. Deve ser consumido **com moderação** e com
 
 Receita popular que combina cravo-da-índia e folhas secas de [louro](/preparacoes/louro), fervidos em água.
 
-> **Conteúdo pendente:** quantidades, tempo de preparo e frequência dos chás de cravo serão publicados somente após conferência em fonte confiável. O cravo-da-índia não consta no *Formulário de Fitoterápicos da Farmacopeia Brasileira* (1ª edição).
-
 ## Evidências
 
 | Finalidade | Classificação |
@@ -54,9 +52,7 @@ O cravo-da-índia é uma especiaria usada há séculos na culinária e na medici
 
 ## Contraindicações
 
-> **Conteúdo pendente:** as contraindicações específicas do cravo-da-índia ainda serão conferidas em fonte confiável.
-
-Até lá, valem os cuidados gerais:
+Cuidados gerais:
 
 - Use somente com orientação de médico ou fitoterapeuta.
 - Gestantes, lactantes e crianças: não use sem orientação profissional.

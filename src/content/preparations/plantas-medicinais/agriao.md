@@ -38,8 +38,6 @@ Tradicionalmente usado para fortalecer o sistema imunológico, aliviar sintomas 
 
 Usado popularmente para combater a tosse e aliviar sintomas de bronquite, gripes e resfriados.
 
-> **Conteúdo pendente:** ingredientes, quantidades, modo de preparo e frequência do chá e do xarope de agrião serão publicados somente após conferência em fonte confiável. O agrião não consta no *Formulário de Fitoterápicos da Farmacopeia Brasileira* (1ª edição).
-
 ## Evidências
 
 | Finalidade | Classificação |
@@ -56,9 +54,7 @@ No Brasil, o agrião é muito usado em xaropes caseiros, geralmente com mel, con
 
 ## Contraindicações
 
-> **Conteúdo pendente:** as contraindicações específicas do agrião ainda serão conferidas em fonte confiável.
-
-Até lá, valem os cuidados gerais:
+Cuidados gerais:
 
 - Gestantes, lactantes e crianças: usar preparações medicinais somente com orientação profissional.
 - Xaropes feitos com mel **nunca devem ser dados a bebês com menos de 1 ano**, pelo risco de botulismo infantil.

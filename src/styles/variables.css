@@ -2,29 +2,31 @@
   color-scheme: dark;
 
   /* Paleta botânica — tema escuro */
-  --moss: #35523f;
-  --moss-deep: #1c2d23;
+  --moss: #40644a;
+  --moss-deep: #1a2f22;
   --leaf: #4f6f55;
   --sage: #8fa886;
-  --sage-wash: #233229;
+  --sage-wash: #263a2e;
   --gold: #cba45d;
   --gold-soft: #dcc690;
   --gold-wash: #2b2619;
   --clay: #d38e63;
 
   /* Uso semântico */
-  --bg: #111813;
-  --bg-deep: #0b100d;
-  --paper: #1b2620;
-  --surface: #17211b;
+  --bg: #18261e;
+  --bg-deep: #101b14;
+  --paper: #202f26;
+  --surface: #1c2b22;
   --text: #e4e1d6;
-  --text-muted: #a3aa9e;
+  --text-muted: #a9b5a6;
   --heading: #f2eee2;
   --accent: #aecba3;
   --link: #b6d4aa;
-  --border: #27342c;
-  --border-strong: #3a4b40;
+  --border: #2e4136;
+  --border-strong: #42584a;
   --focus: #d9b25a;
+  /* destaque do título da página inicial: troque por var(--clay) para testar o terracota */
+  --hero-accent: var(--accent);
 
   --font-body: 'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-heading: var(--font-body);
@@ -38,6 +40,33 @@
   --max-width: 76rem;
   --gutter: 1rem;
   --header-h: 4.25rem;
+}
+
+/* Tema claro (botão no canto da tela) */
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --sage: #5f7f5f;
+  --sage-wash: #e7ead9;
+  --gold-wash: #f3ebd3;
+
+  --bg: #f6f2e8;
+  --bg-deep: #15221a;
+  --paper: #fffdf7;
+  --surface: #efe9db;
+  --text: #2a3228;
+  --text-muted: #5c665a;
+  --heading: #15231a;
+  --accent: #2f5a3d;
+  --link: #2c5a3a;
+  --border: #ddd5c2;
+  --border-strong: #c5bba4;
+  --focus: #a8741a;
+  --hero-accent: #aecba3;
+
+  --shadow-sm: 0 1px 2px rgb(40 50 30 / 10%);
+  --shadow: 0 1px 2px rgb(40 50 30 / 10%), 0 8px 24px -8px rgb(40 50 30 / 18%);
+  --shadow-lg: 0 2px 4px rgb(40 50 30 / 10%), 0 18px 40px -12px rgb(40 50 30 / 28%);
 }
 
 @media (min-width: 48rem) {

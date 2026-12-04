@@ -12,6 +12,12 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap"
     />
+    <script>
+      // Aplica o tema salvo antes da página aparecer, para não piscar
+      try {
+        if (localStorage.getItem('tema') === 'claro') document.documentElement.dataset.theme = 'light'
+      } catch (e) {}
+    </script>
     <title>Medicina Ancestral</title>
   </head>
   <body>

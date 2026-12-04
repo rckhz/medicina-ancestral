@@ -60,8 +60,6 @@ O *Formulário de Fitoterápicos da Farmacopeia Brasileira* descreve uma tintura
 
 Uma receita popular muito comum é o chá de alho, preparado puro ou com mel, gengibre ou limão.
 
-> **Conteúdo pendente:** quantidades, modo de preparo e frequência do chá de alho serão publicados somente após conferência em fonte confiável.
-
 ## Evidências
 
 | Finalidade | Classificação |

@@ -2,6 +2,7 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import Footer from './components/Footer/Footer'
 import Header from './components/Header/Header'
 import ScrollToTop from './components/ScrollToTop/ScrollToTop'
+import ThemeToggle from './components/ThemeToggle/ThemeToggle'
 import About from './pages/About/About'
 import Categories from './pages/Categories/Categories'
 import ConditionDetails from './pages/ConditionDetails/ConditionDetails'
@@ -34,6 +35,7 @@ export default function App() {
         </Routes>
       </main>
       <Footer />
+      <ThemeToggle />
     </BrowserRouter>
   )
 }
