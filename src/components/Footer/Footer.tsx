@@ -23,7 +23,6 @@ export default function Footer() {
       </div>
       <div className="container site-footer__bottom">
         <p>Medicina Ancestral — projeto de educação em saúde.</p>
-        <p>SAMU: 192</p>
       </div>
     </footer>
   )
