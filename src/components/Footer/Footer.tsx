@@ -20,21 +20,6 @@ export default function Footer() {
             <li><Link to="/sobre">Sobre o projeto e fontes</Link></li>
           </ul>
         </nav>
-
-        <section aria-labelledby="aviso-geral" className="site-footer__notice">
-          <h2 id="aviso-geral">Aviso importante</h2>
-          <p>
-            Este site possui finalidade exclusivamente educativa e não substitui avaliação, diagnóstico ou
-            orientação de profissionais de saúde. Informações sobre plantas medicinais e preparações
-            tradicionais não representam necessariamente eficácia comprovada.
-          </p>
-          <p>
-            Não interrompa nem altere tratamentos prescritos por conta própria. Preparações naturais também
-            podem apresentar contraindicações, efeitos adversos e interações medicamentosas. Em caso de
-            sintomas intensos, persistentes ou sinais de urgência, procure atendimento profissional
-            (SAMU: 192).
-          </p>
-        </section>
       </div>
       <div className="container site-footer__bottom">
         <p>Medicina Ancestral — projeto de educação em saúde.</p>

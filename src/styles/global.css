@@ -1322,7 +1322,7 @@ td:first-child strong {
 
 .site-footer__grid {
   display: grid;
-  grid-template-columns: 1.1fr 0.8fr 1.6fr;
+  grid-template-columns: 1.6fr 1fr;
   gap: 3rem;
   padding-top: 4rem;
   padding-bottom: 3rem;
@@ -1367,10 +1367,6 @@ td:first-child strong {
   text-decoration: underline;
 }
 
-.site-footer__notice p {
-  margin: 0 0 0.75rem;
-}
-
 .site-footer__bottom {
   display: flex;
   flex-wrap: wrap;
@@ -1390,10 +1386,6 @@ td:first-child strong {
 @media (max-width: 56rem) {
   .site-footer__grid {
     grid-template-columns: 1fr 1fr;
-  }
-
-  .site-footer__notice {
-    grid-column: 1 / -1;
   }
 }
 
